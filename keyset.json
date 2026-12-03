@@ -1,0 +1,20 @@
+{
+  "subject": "qotp.co refiner gateway",
+  "not_after": 1827801900,
+  "receipt_signing_keys": [
+    {
+      "key_id": "receipt-1",
+      "algo": "ed25519",
+      "public_key": "fd574f6c0d33f78ebc832a5e86527123f6a09b03d26088e4b10fcc8719e57f49"
+    }
+  ],
+  "e2ee_public_keys": [],
+  "tls_public_keys": [],
+  "checkpoint_signing_keys": [
+    {
+      "key_id": "checkpoint-1",
+      "algo": "ed25519",
+      "public_key": "1c3b9c4e960a9ad0932a85b7083aae94cd87fc240f6f82bbf2d0e9c3bf7db66b"
+    }
+  ]
+}
